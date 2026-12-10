@@ -25,8 +25,10 @@
     return "ongoing";
   }
 
+  // 순서 = 고정 글 먼저, 그 안에서는 index.json 순서(작성 페이지에서 조정한 순서)
   function view(index, o) {
-    return index.filter(function (e) {
+    return index.map(function (e, i) { return { e: e, i: i }; }).filter(function (x) {
+      var e = x.e;
       if (o.lang !== "all" && e.lang !== o.lang) return false;
       if (o.tag && e.tags.indexOf(o.tag) < 0) return false;
       var p = phase(e, o.today);
@@ -34,9 +36,9 @@
       if (o.tab === "ended") return p === "ended";
       return true;
     }).sort(function (a, b) {
-      if (a.pinned !== b.pinned) return a.pinned ? -1 : 1;
-      return a.publishedAt < b.publishedAt ? 1 : a.publishedAt > b.publishedAt ? -1 : 0;
-    });
+      if (a.e.pinned !== b.e.pinned) return a.e.pinned ? -1 : 1;
+      return a.i - b.i;
+    }).map(function (x) { return x.e; });
   }
 
   function tagsOf(index) {

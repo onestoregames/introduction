@@ -15,7 +15,6 @@
     ongoing: { ko: "진행중", en: "Ongoing", zh: "进行中", ja: "開催中" },
     upcoming: { ko: "예정", en: "Upcoming", zh: "即将开始", ja: "予定" },
     ended: { ko: "종료", en: "Ended", zh: "已结束", ja: "終了" },
-    pinned: { ko: "고정", en: "Pinned", zh: "置顶", ja: "固定" },
     period: { ko: "기간", en: "Period", zh: "期间", ja: "期間" },
   };
   function lang() { return h.getAttribute("data-lang") || "en"; }
@@ -56,7 +55,6 @@
     list.slice(0, shown).forEach(function (e) {
       var li = el("li", "ev-item"), a = el("a", "ev-link"), head = el("div", "ev-head");
       a.href = "event-post.html?id=" + e.id + "&lang=" + lang();
-      if (e.pinned) head.appendChild(el("span", "ev-badge pin", t("pinned")));
       var p = V.phase(e, today);
       if (p) head.appendChild(el("span", "ev-badge " + p, t(p)));
       head.appendChild(el("h2", "ev-title", e.title));
