@@ -1,0 +1,47 @@
+/* 이벤트 목록·상세. 대문 style.css 토큰을 쓴다. 본문 모양은 content.css. */
+@font-face{font-family:"PaperlogyFull";src:url("fonts/PaperlogyFull-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"PaperlogyFull";src:url("fonts/PaperlogyFull-800.woff2") format("woff2");font-weight:700 900;font-display:swap}
+.ev{background:var(--soft)}
+/* 글 제목·작성자·미리보기는 빌드 뒤에 들어온다 → 페이지 글자로 줄인 Paperlogy 에 없는 글자가 섞이지 않게 전체 폰트(ko·en 화면만, 중·일은 Noto 유지) */
+html:is([data-lang="ko"],[data-lang="en"]) :is(.ev-list,.ev-tags,.ev-post){font-family:"PaperlogyFull","Paperlogy",system-ui,sans-serif}
+.ev-wrap{padding-top:32px;padding-bottom:64px}
+.ev-profile{display:flex;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 28px}
+.ev-logo{width:72px;height:72px;border-radius:50%;background:var(--navy);padding:14px}
+.ev-profile h1{margin:0;font-size:clamp(22px,3vw,30px);line-height:1.3}
+.ev-count{margin:6px 0 0;color:var(--muted);font-size:15px}
+.ev-count b{color:var(--ink);font-size:18px}
+.ev-tabs{display:flex;gap:4px;margin:28px 0 0;border-bottom:1px solid var(--line)}
+.ev-tabs button{all:unset;cursor:pointer;padding:12px 18px;font-weight:600;color:var(--muted);border-bottom:3px solid transparent}
+.ev-tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--purple);font-weight:800}
+.ev-tabs button:focus-visible{outline:3px solid var(--lilac);outline-offset:2px}
+.ev-filters{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:16px 0}
+.ev-filters label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
+.ev-filters select{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.ev-tags{display:flex;flex-wrap:wrap;gap:6px}
+.ev-chip{display:inline-block;font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:3px 12px;background:#fff;color:var(--muted);cursor:pointer}
+.ev-chip[aria-pressed="true"]{background:var(--purple-ink);border-color:var(--purple-ink);color:#fff}
+.ev-state{color:var(--muted);min-height:1.5em}
+.ev-list{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:16px}
+.ev-item+.ev-item{border-top:1px solid var(--line)}
+.ev-link{display:block;padding:22px 24px;color:inherit;text-decoration:none}
+.ev-link:hover .ev-title,.ev-link:focus-visible .ev-title{color:var(--purple-ink);text-decoration:underline}
+.ev-link:focus-visible{outline:3px solid var(--lilac);outline-offset:-3px;border-radius:16px}
+.ev-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ev-title{margin:0;font-size:19px;line-height:1.45}
+.ev-badge{font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px}
+.ev-badge.ongoing{background:var(--mint-soft);color:var(--mint-ink)}
+.ev-badge.upcoming{background:rgba(107,76,255,.12);color:var(--purple-ink)}
+.ev-badge.ended{background:#eef0f5;color:var(--muted)}
+.ev-badge.pin{background:rgba(232,32,74,.1);color:var(--red-ink)}
+.ev-meta{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.ev-excerpt{margin:10px 0 0;font-size:15px;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ev-chips-inline{margin:8px 0 0;font-size:13px;color:var(--purple-ink)}
+.ev-more{display:block;margin:20px auto 0;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.ev-more[hidden]{display:none}
+.ev-back{display:inline-block;margin-bottom:16px;color:var(--purple-ink);font-weight:600;text-decoration:none}
+.ev-post{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px clamp(20px,4vw,48px)}
+.ev-post h1{margin:0;font-size:clamp(24px,3.4vw,32px);line-height:1.35}
+.ev-period{margin:4px 0 0;font-weight:600;color:var(--purple-ink)}
+.ev-chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 24px}
+.ev-chips .ev-chip{cursor:default}
+@media (max-width:600px){.ev-profile{padding:18px}.ev-logo{width:56px;height:56px;padding:10px}.ev-link{padding:18px 16px}.ev-tabs button{padding:10px 12px}}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-lang="en"
+  data-title-ko="게임 이벤트 · 원스토어" data-title-en="Game Events · ONEstore" data-title-zh="游戏活动 · ONEstore" data-title-ja="ゲームイベント · ONEstore"
+  data-desc-ko="원스토어 게임 이벤트 공지" data-desc-en="ONEstore game event notices" data-desc-zh="ONEstore 游戏活动公告" data-desc-ja="ONEstore ゲームイベントのお知らせ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://onestoregames.github.io data:; font-src 'self'; connect-src 'self' https://onestoregames.github.io https://intro-ref.lsi7564.workers.dev; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<title>Game Events · ONEstore</title>
+<meta name="description" content="ONEstore game event notices">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preload" href="fonts/Paperlogy-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Paperlogy-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=e5278ded">
+<link rel="stylesheet" href="content.css?v=040d6a34">
+<link rel="stylesheet" href="event.css?v=7653a3b3">
+<script src="site.js?v=1ceebeff"></script>
+<script src="purify.min.js?v=26ec9ebf"></script>
+<script src="sanitize.js?v=b1a99cce"></script>
+<script src="event-model.js?v=a68a9f17"></script>
+<script src="event.js?v=b0e1b460" defer></script>
+</head>
+<body class="ev">
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="index.html" data-lang-link><img src="assets/logo-w.png" alt="ONE store"><span lang="ko">← 처음으로</span><span lang="en">← Home</span><span lang="zh-Hans">← 返回首页</span><span lang="ja">← トップへ</span></a>
+  <div class="lang-toggle" role="group" aria-label="Language">
+    <a href="event.html?lang=ko" data-set="ko" hreflang="ko">KO</a>
+    <a href="event.html?lang=en" data-set="en" hreflang="en" aria-current="true">EN</a>
+    <a href="event.html?lang=zh" data-set="zh" hreflang="zh-Hans">中文</a>
+    <a href="event.html?lang=ja" data-set="ja" hreflang="ja">日本語</a>
+  </div>
+</div></header>
+<main class="wrap ev-wrap">
+  <section class="ev-profile">
+    <img src="assets/favicon.png" alt="" class="ev-logo">
+    <div>
+      <h1 lang="ko">ONE store 게임 이벤트</h1><h1 lang="en">ONE store Game Events</h1><h1 lang="zh-Hans">ONE store 游戏活动</h1><h1 lang="ja">ONE store ゲームイベント</h1>
+      <p class="ev-count"><b id="ev-total">–</b> <span lang="ko">게시물</span><span lang="en">posts</span><span lang="zh-Hans">篇帖子</span><span lang="ja">件の投稿</span></p>
+    </div>
+  </section>
+  <nav class="ev-tabs" role="tablist" id="ev-tabs">
+    <button role="tab" data-tab="ongoing" aria-selected="true"><span lang="ko">진행중</span><span lang="en">Ongoing</span><span lang="zh-Hans">进行中</span><span lang="ja">開催中</span></button>
+    <button role="tab" data-tab="all"><span lang="ko">전체</span><span lang="en">All</span><span lang="zh-Hans">全部</span><span lang="ja">すべて</span></button>
+    <button role="tab" data-tab="ended"><span lang="ko">종료</span><span lang="en">Ended</span><span lang="zh-Hans">已结束</span><span lang="ja">終了</span></button>
+  </nav>
+  <div class="ev-filters">
+    <label><span lang="ko">글 언어</span><span lang="en">Post language</span><span lang="zh-Hans">帖子语言</span><span lang="ja">投稿の言語</span>
+      <select id="ev-lang"><option value="cur" id="ev-lang-cur"></option><option value="all">All · 전체</option></select></label>
+    <div class="ev-tags" id="ev-tags"></div>
+  </div>
+  <p class="ev-state" id="ev-state" role="status"></p>
+  <ol class="ev-list" id="ev-list"></ol>
+  <button class="btn ev-more" id="ev-more" hidden><span lang="ko">더 보기</span><span lang="en">More</span><span lang="zh-Hans">查看更多</span><span lang="ja">もっと見る</span></button>
+</main>
+</body>
+</html>

@@ -1,0 +1,22 @@
+/* 이벤트 본문 모양. 원본: 35_event-notice/shared/content.css — 복사본 직접 수정 금지(build/sync_shared.py).
+   색·크기 class 는 sanitize.js 의 COLORS·SIZES 와 같아야 한다(tests/test_sync_shared.py 가 대조). */
+.ev-body{font-family:"PaperlogyFull","Paperlogy",system-ui,sans-serif;font-size:16px;line-height:1.75;color:#1b1d3a;overflow-wrap:anywhere}
+.ev-body p{margin:0 0 .9em}
+.ev-body h2{font-size:22px;line-height:1.35;margin:1.4em 0 .5em}
+.ev-body h3{font-size:18px;line-height:1.4;margin:1.2em 0 .4em}
+.ev-body ul,.ev-body ol{padding-left:1.4em;margin:0 0 .9em}
+.ev-body blockquote{margin:0 0 .9em;padding:10px 16px;border-left:3px solid #4a2fe0;background:#f6f6fb;border-radius:0 8px 8px 0}
+.ev-body a{color:#4a2fe0;text-decoration:underline;text-underline-offset:2px}
+.ev-body img{display:block;max-width:100%;height:auto;margin:12px 0;border-radius:8px}
+.ev-body .c-brand{color:#4a2fe0}
+.ev-body .c-black{color:#1b1d3a}
+.ev-body .c-gray{color:#5b5f7a}
+.ev-body .c-red{color:#c4123a}
+.ev-body .c-orange{color:#b45309}
+.ev-body .c-green{color:#086b5a}
+.ev-body .c-blue{color:#1d4ed8}
+.ev-body .c-pink{color:#be185d}
+.ev-body .fs-s{font-size:14px}
+.ev-body .fs-m{font-size:16px}
+.ev-body .fs-l{font-size:20px;line-height:1.5}
+.ev-body .fs-xl{font-size:26px;line-height:1.4}
