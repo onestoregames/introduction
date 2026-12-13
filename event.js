@@ -37,7 +37,7 @@
   }
 
   // ---------- 목록 ----------
-  var all = [], shown = 10, loaded = false, st = { tab: "ongoing", lang: "cur", tag: null };
+  var all = [], shown = 10, loaded = false, st = { tab: "ongoing", lang: "all", tag: null }; // 글 언어 선택 숨김 동안은 모든 언어 글(2026-12-10)
   function renderList() {
     var today = V.todayKst(Date.now()), L = st.lang === "all" ? "all" : LANG_ATTR[lang()];
     $("ev-lang-cur").textContent = LANG_NAME[LANG_ATTR[lang()]];

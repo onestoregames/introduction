@@ -36,7 +36,7 @@ html:is([data-lang="ko"],[data-lang="en"]) :is(.ev-list,.ev-tags,.ev-post){font-
 .ev-excerpt{margin:10px 0 0;font-size:15px;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .ev-chips-inline{margin:8px 0 0;font-size:13px;color:var(--purple-ink)}
 .ev-more{display:block;margin:20px auto 0;background:#fff;border:1px solid var(--line);color:var(--ink)}
-.ev-more[hidden]{display:none}
+.ev-more[hidden],.lang-toggle[hidden],.ev-filters label[hidden]{display:none}
 .ev-back{display:inline-block;margin-bottom:16px;color:var(--purple-ink);font-weight:600;text-decoration:none}
 .ev-post{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px clamp(20px,4vw,48px)}
 .ev-post h1{margin:0;font-size:clamp(24px,3.4vw,32px);line-height:1.35}
