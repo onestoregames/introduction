@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" data-lang="en"
+  data-title-ko="AI게임 개발사 안내 · 원스토어"
+  data-title-en="AI Games Developer Guide · ONEstore"
+  data-title-zh="AI 游戏开发商指南 · ONEstore"
+  data-title-ja="AI ゲーム デベロッパー向けガイド · ONEstore"
+  data-desc-ko="AI로 만든 웹게임을 원스토어에 출시하는 방법과 수수료, 원스토어가 고른 게임을 이용자에게 소개하는 노출 지원을 안내합니다."
+  data-desc-en="How to launch web games made with AI on ONEstore, the fees, and the exposure support ONEstore gives to the games it selects."
+  data-desc-zh="介绍如何在 ONEstore 上线用 AI 制作的网页游戏、服务费率，以及 ONEstore 为精选游戏提供的曝光支持。"
+  data-desc-ja="AI で作ったウェブゲームを ONEstore で配信する方法と手数料、ONEstore が選んだゲームをユーザーに紹介する露出サポートをご案内します。">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Games Developer Guide · ONEstore</title>
+<meta name="description" content="How to launch web games made with AI on ONEstore, the fees, and the exposure support ONEstore gives to the games it selects.">
+<meta property="og:title" content="AI Games Developer Guide · ONEstore">
+<meta property="og:description" content="How to launch web games made with AI on ONEstore, the fees, and the exposure support ONEstore gives to the games it selects.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://introduction.onestorecorp.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://introduction.onestorecorp.com/assets/og-image.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preload" href="fonts/Paperlogy-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Paperlogy-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Paperlogy-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=5e923d1c">
+<script src="site.js?v=1ceebeff"></script>
+</head>
+<body class="ag">
+
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="index.html" data-lang-link><img src="assets/logo-w.png" alt="ONE store"><span lang="ko">← 처음으로</span><span lang="en">← Home</span><span lang="zh-Hans">← 返回首页</span><span lang="ja">← トップへ</span></a>
+  <div class="lang-toggle" role="group" aria-label="Language">
+    <a href="aigames.html?lang=ko" data-set="ko" hreflang="ko">KO</a>
+    <a href="aigames.html?lang=en" data-set="en" hreflang="en" aria-current="true">EN</a>
+    <a href="aigames.html?lang=zh" data-set="zh" hreflang="zh-Hans">中文</a>
+    <a href="aigames.html?lang=ja" data-set="ja" hreflang="ja">日本語</a>
+  </div>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">AI GAMES · ONEstore</p>
+  <h1 lang="ko">AI로 만든 웹게임을 <em>원스토어</em>에 출시하세요</h1><h1 lang="en">Launch your AI-made web game on <em>ONEstore</em></h1><h1 lang="zh-Hans">将用 AI 制作的网页游戏上线到 <em>ONEstore</em></h1><h1 lang="ja">AI で作ったウェブゲームを <em>ONEstore</em> で配信</h1>
+  <p class="lede" lang="ko">AI로 만든 웹게임을 원스토어에 출시하는 방법과 수수료, 원스토어가 고른 게임을 이용자에게 소개하는 노출 지원을 안내합니다.</p><p class="lede" lang="en">How to launch a web game made with AI on ONEstore, the fees, and the exposure support ONEstore gives to the games it selects.</p><p class="lede" lang="zh-Hans">介绍如何在 ONEstore 上线用 AI 制作的网页游戏、服务费率，以及 ONEstore 为精选游戏提供的曝光支持。</p><p class="lede" lang="ja">AI で作ったウェブゲームを ONEstore で配信する方法と手数料、ONEstore が選んだゲームをユーザーに紹介する露出サポートをご案内します。</p>
+  <div class="ctas">
+    <a class="btn primary" href="https://onestore-dev.gitbook.io/dev/docs/apps/register-app/ai-game" target="_blank" rel="noopener"><span lang="ko">AI Game 가이드 보기</span><span lang="en">View the AI Game guide</span><span lang="zh-Hans">查看 AI Game 指南</span><span lang="ja">AI Game ガイドを見る</span></a>
+    <a class="btn ghost" href="#plugin"><span lang="ko">원스토어 플러그인 ↓</span><span lang="en">ONEstore plugin ↓</span><span lang="zh-Hans">ONEstore 插件 ↓</span><span lang="ja">ONEstore プラグイン ↓</span></a>
+    <a class="btn ghost" href="#exposure"><span lang="ko">노출 지원 ↓</span><span lang="en">Exposure support ↓</span><span lang="zh-Hans">曝光支持 ↓</span><span lang="ja">露出サポート ↓</span></a>
+  </div>
+</div></section>
+<section class="nums"><div class="wrap">
+  <div class="num">
+    <b>HTML5</b>
+    <span lang="ko">웹게임 우선, 원콘솔에서 등록</span><span lang="en">Web games first, registered in ONEconsole</span><span lang="zh-Hans">网页游戏优先，在 ONEconsole 登记</span><span lang="ja">ウェブゲーム優先、ONEconsole で登録</span>
+  </div>
+  <div class="num">
+    <b>20%</b>
+    <span lang="ko">인앱결제 서비스 이용료(사용자 결제금액 기준)</span><span lang="en">In-app purchase service fee (on the amount the user pays)</span><span lang="zh-Hans">应用内支付服务费（按用户支付金额计）</span><span lang="ja">アプリ内決済のサービス利用料（ユーザー決済金額基準）</span>
+  </div>
+  <div class="num">
+    <b>80 : 20</b>
+    <span lang="ko">인앱광고 수익 배분(개발자 : 원스토어)</span><span lang="en">In-app ad revenue split (developer : ONEstore)</span><span lang="zh-Hans">应用内广告收益分配（开发者 : ONEstore）</span><span lang="ja">アプリ内広告の収益配分（デベロッパー : ONEstore）</span>
+  </div>
+  <div class="num">
+    <b lang="ko">2가지</b><b lang="en">2 ways</b><b lang="zh-Hans">2种</b><b lang="ja">2種類</b>
+    <span lang="ko">노출 지원: 상단 피쳐드 · 매거진</span><span lang="en">Exposure support: top featured banner, magazine</span><span lang="zh-Hans">曝光支持：顶部精选 · 杂志</span><span lang="ja">露出サポート：トップフィーチャー・マガジン</span>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">01</span>
+    <h2 class="sec-title" lang="ko">AI게임이란?</h2><h2 class="sec-title" lang="en">What is an AI Game?</h2><h2 class="sec-title" lang="zh-Hans">什么是 AI 游戏？</h2><h2 class="sec-title" lang="ja">AI ゲームとは？</h2>
+    <p class="sec-lead" lang="ko">Claude, ChatGPT, Gemini 등 AI 도구를 활용해 만든 게임입니다. 원콘솔(ONEconsole)에서 상품을 등록할 때 'AI를 활용한 게임 여부'를 '예'로 설정하면 AI Game으로 분류되어, 원스토어 앱의 AI Games 메뉴에서 이용자에게 소개됩니다.</p><p class="sec-lead" lang="en">A game made with AI tools such as Claude, ChatGPT or Gemini. When you register the product in ONEconsole and set "Game made with AI" to "Yes", it is classified as an AI Game and introduced to users in the AI Games menu of the ONEstore app.</p><p class="sec-lead" lang="zh-Hans">指使用 Claude、ChatGPT、Gemini 等 AI 工具制作的游戏。在 ONEconsole 登记商品时，将“是否为使用 AI 制作的游戏”设为“是”，即可归类为 AI Game，并在 ONEstore 应用的 AI Games 菜单中向用户展示。</p><p class="sec-lead" lang="ja">Claude、ChatGPT、Gemini などの AI ツールを活用して作ったゲームです。ONEconsole で商品を登録する際に「AI を活用したゲームか」を「はい」に設定すると AI Game に分類され、ONEstore アプリの AI Games メニューでユーザーに紹介されます。</p>
+  </div>
+  <div class="grid g4">
+    <article class="card">
+      <span class="no">01</span>
+      <h3 lang="ko">AI Games 전용 메뉴</h3><h3 lang="en">Dedicated AI Games menu</h3><h3 lang="zh-Hans">AI Games 专属菜单</h3><h3 lang="ja">AI Games 専用メニュー</h3>
+      <p lang="ko">AI로 만든 게임을 한곳에 모은 원스토어 앱 하단 메뉴입니다. 이용자는 설치 없이 바로 플레이합니다.</p><p lang="en">A bottom menu in the ONEstore app that gathers games made with AI in one place. Users play right away, with nothing to install.</p><p lang="zh-Hans">ONEstore 应用底部菜单，集中展示用 AI 制作的游戏。用户无需安装即可直接游玩。</p><p lang="ja">AI で作ったゲームを一か所に集めた ONEstore アプリ下部のメニューです。ユーザーはインストールなしですぐにプレイできます。</p>
+    </article>
+    <article class="card">
+      <span class="no">02</span>
+      <h3 lang="ko">개인 개발자와 소규모 팀도 정식 출시</h3><h3 lang="en">Solo developers and small teams can launch too</h3><h3 lang="zh-Hans">个人开发者和小团队也能正式上线</h3><h3 lang="ja">個人開発者や小規模チームも正式リリース</h3>
+      <p lang="ko">개발 경험이 없어도 AI 도구로 게임을 완성했다면 정식 상품으로 출시할 수 있습니다.</p><p lang="en">Even without development experience, if you finished your game with AI tools, you can launch it as a full product.</p><p lang="zh-Hans">即使没有开发经验，只要用 AI 工具完成了游戏，就能作为正式商品上线。</p><p lang="ja">開発経験がなくても、AI ツールでゲームを完成させれば正式な商品としてリリースできます。</p>
+    </article>
+    <article class="card">
+      <span class="no">03</span>
+      <h3 lang="ko">인앱결제·인앱광고로 수익화</h3><h3 lang="en">Monetize with IAP and in-app ads</h3><h3 lang="zh-Hans">通过应用内支付·应用内广告变现</h3><h3 lang="ja">アプリ内決済・アプリ内広告で収益化</h3>
+      <p lang="ko">웹게임 Web SDK에 결제 API, 광고 API를 붙여 둘 중 하나만 쓰거나 함께 운영합니다.</p><p lang="en">Add the payment API and ad API to the web game Web SDK, and use either one or both.</p><p lang="zh-Hans">在网页游戏 Web SDK 中接入支付 API 和广告 API，可只用其一，也可同时运营。</p><p lang="ja">ウェブゲーム用 Web SDK に決済 API と広告 API を組み込み、どちらか一方だけ、または両方を運用できます。</p>
+    </article>
+    <article class="card">
+      <span class="no">04</span>
+      <h3 lang="ko">말로 시켜서 출시까지</h3><h3 lang="en">Launch just by asking</h3><h3 lang="zh-Hans">动动嘴就能上线</h3><h3 lang="ja">話しかけるだけでリリースまで</h3>
+      <p lang="ko">원스토어 플러그인을 쓰면 가이드 확인, SDK 연동, 원콘솔 등록을 AI 코딩 도구 안에서 진행합니다.</p><p lang="en">With the ONEstore plugin, you check the guide, integrate the SDK and register in ONEconsole without leaving your AI coding tool.</p><p lang="zh-Hans">使用 ONEstore 插件，可在 AI 编程工具中完成查看指南、对接 SDK 和在 ONEconsole 登记。</p><p lang="ja">ONEstore プラグインを使えば、ガイドの確認、SDK 連携、ONEconsole への登録を AI コーディングツールの中で進められます。</p>
+    </article>
+  </div>
+
+  <h3 class="sub" lang="ko">등록 방법</h3><h3 class="sub" lang="en">How to register</h3><h3 class="sub" lang="zh-Hans">登记方法</h3><h3 class="sub" lang="ja">登録方法</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr>
+      <th lang="ko">항목</th><th lang="en">Item</th><th lang="zh-Hans">项目</th><th lang="ja">項目</th>
+      <th lang="ko">내용</th><th lang="en">Details</th><th lang="zh-Hans">内容</th><th lang="ja">内容</th>
+    </tr></thead>
+    <tbody>
+      <tr><td lang="ko">대상</td><td lang="en">Eligible</td><td lang="zh-Hans">对象</td><td lang="ja">対象</td><td lang="ko">AI 도구로 만든 웹게임(HTML5). 등록 조건은 Web 상품과 같습니다.</td><td lang="en">Web games (HTML5) made with AI tools. Registration requirements are the same as for Web products.</td><td lang="zh-Hans">用 AI 工具制作的网页游戏（HTML5）。登记条件与 Web 商品相同。</td><td lang="ja">AI ツールで作ったウェブゲーム（HTML5）。登録条件は Web 商品と同じです。</td></tr>
+      <tr><td lang="ko">원콘솔 경로</td><td lang="en">ONEconsole path</td><td lang="zh-Hans">ONEconsole 路径</td><td lang="ja">ONEconsole の操作</td><td lang="ko">Apps > 신규 상품 등록 > 서비스 구분 'AI를 활용한 게임 여부' 예 > OS Web > Web 상품관리 > 기본정보에서 실행 URL과 제작 툴 입력</td><td lang="en">Apps > Register new product > Service type: "Game made with AI" Yes > OS: Web > Web product management > Basic info: enter the launch URL and the creation tool</td><td lang="zh-Hans">Apps > 登记新商品 > 服务类型“是否为使用 AI 制作的游戏”选“是” > OS 选 Web > Web 商品管理 > 在基本信息中填写运行 URL 和制作工具</td><td lang="ja">Apps > 新規商品登録 > サービス区分「AI を活用したゲームか」を「はい」 > OS は Web > Web 商品管理 > 基本情報で実行 URL と制作ツールを入力</td></tr>
+      <tr><td lang="ko">필수 연동</td><td lang="en">Required integration</td><td lang="zh-Hans">必须对接</td><td lang="ja">必須連携</td><td lang="ko">웹게임 Web SDK (원스토어 앱 안에서 게임이 동작하는 데 필요)</td><td lang="en">Web game Web SDK (needed for the game to run inside the ONEstore app)</td><td lang="zh-Hans">网页游戏 Web SDK（游戏在 ONEstore 应用内运行所必需）</td><td lang="ja">ウェブゲーム用 Web SDK（ONEstore アプリ内でゲームが動作するために必要）</td></tr>
+    </tbody>
+  </table></div>
+  <div class="notice">
+    <p lang="ko">'AI를 활용한 게임 여부'는 등록할 때 한 번만 정합니다. 이미 등록한 Web 상품은 AI Game으로 바꿀 수 없어 새로 등록해야 합니다.</p><p lang="en">"Game made with AI" is set only once, at registration. A Web product that is already registered cannot be changed to an AI Game; register it again as a new product.</p><p lang="zh-Hans">“是否为使用 AI 制作的游戏”仅在登记时设定一次。已登记的 Web 商品无法改为 AI Game，需要重新登记。</p><p lang="ja">「AI を活用したゲームか」は登録時に一度だけ設定します。登録済みの Web 商品は AI Game に変更できないため、新たに登録する必要があります。</p>
+  </div>
+</div></section>
+
+<section class="sec soft" id="plugin"><div class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">02</span>
+    <h2 class="sec-title" lang="ko">원스토어 플러그인으로 한 번에</h2><h2 class="sec-title" lang="en">All in one with the ONEstore plugin</h2><h2 class="sec-title" lang="zh-Hans">用 ONEstore 插件一次搞定</h2><h2 class="sec-title" lang="ja">ONEstore プラグインでまとめて</h2>
+    <p class="sec-lead" lang="ko">Claude Code, Codex, Antigravity CLI, Grok Build에 원스토어 플러그인을 설치하면 출시에 필요한 과정을 AI에게 말로 맡길 수 있습니다. 플러그인은 무료입니다.</p><p class="sec-lead" lang="en">Install the ONEstore plugin in Claude Code, Codex, Antigravity CLI or Grok Build, and you can hand the launch steps to the AI just by asking. The plugin is free.</p><p class="sec-lead" lang="zh-Hans">在 Claude Code、Codex、Antigravity CLI、Grok Build 中安装 ONEstore 插件后，只需用语言吩咐，即可把上线所需的流程交给 AI。插件免费。</p><p class="sec-lead" lang="ja">Claude Code、Codex、Antigravity CLI、Grok Build に ONEstore プラグインをインストールすると、リリースに必要な作業を AI に話しかけるだけで任せられます。プラグインは無料です。</p>
+  </div>
+  <div class="grid g3">
+    <article class="card">
+      <span class="no">01</span>
+      <h3 lang="ko">가이드</h3><h3 lang="en">Guide</h3><h3 lang="zh-Hans">指南</h3><h3 lang="ja">ガイド</h3>
+      <p lang="ko">내 상황에 맞는 출시 순서를 알려 주고, 개발자 가이드 원문을 찾아 근거 링크와 함께 답합니다.</p><p lang="en">Tells you the launch steps for your situation, and answers by finding the original developer guide, with source links.</p><p lang="zh-Hans">根据您的情况告知上线顺序，并查找开发者指南原文，附上依据链接作答。</p><p lang="ja">状況に合ったリリース手順を案内し、デベロッパーガイドの原文を探して根拠リンク付きで回答します。</p>
+    </article>
+    <article class="card">
+      <span class="no">02</span>
+      <h3 lang="ko">SDK 연동</h3><h3 lang="en">SDK integration</h3><h3 lang="zh-Hans">SDK 对接</h3><h3 lang="ja">SDK 連携</h3>
+      <p lang="ko">웹게임에 Web SDK를 붙이고 결제·광고를 연동합니다.</p><p lang="en">Adds the Web SDK to your web game and integrates payments and ads.</p><p lang="zh-Hans">为网页游戏接入 Web SDK，并对接支付和广告。</p><p lang="ja">ウェブゲームに Web SDK を組み込み、決済・広告を連携します。</p>
+    </article>
+    <article class="card">
+      <span class="no">03</span>
+      <h3 lang="ko">원콘솔 등록</h3><h3 lang="en">ONEconsole registration</h3><h3 lang="zh-Hans">ONEconsole 登记</h3><h3 lang="ja">ONEconsole 登録</h3>
+      <p lang="ko">개발자 계정으로 로그인하면 앱 등록, 정보 입력, 검증 요청 전 점검과 검증 요청까지 진행합니다.</p><p lang="en">Once you log in with your developer account, it registers the app, enters the details, runs pre-review checks and submits the review request.</p><p lang="zh-Hans">用开发者账号登录后，可完成应用登记、信息填写、审核申请前检查直至提交审核申请。</p><p lang="ja">デベロッパーアカウントでログインすると、アプリ登録、情報入力、審査リクエスト前の点検から審査リクエストまで進めます。</p>
+    </article>
+  </div>
+  <div class="cmd">
+    <span class="tag" lang="ko">베타</span><span class="tag" lang="en">Beta</span><span class="tag" lang="zh-Hans">测试版</span><span class="tag" lang="ja">ベータ</span>
+    <code>/plugin install onestore --marketplace ONE-store/onestore-plugin</code>
+    <p lang="ko">&gt; 원스토어에 내 게임 출시 준비해줘</p><p lang="en">&gt; Get my game ready to launch on ONEstore</p><p lang="zh-Hans">&gt; 帮我准备在 ONEstore 上线我的游戏</p><p lang="ja">&gt; ONEstore で自分のゲームをリリースする準備をして</p>
+  </div>
+  <p class="fn" lang="ko">앱 등록, 정보 수정, 검증 요청처럼 원콘솔을 바꾸는 작업은 바꿀 내용을 먼저 보여 주고 승인을 받은 뒤 실행합니다. 연령 등급, Web 상품 실행 URL 등록, 원스토어 앱에서의 테스트는 직접 진행합니다.</p><p class="fn" lang="en">Actions that change ONEconsole, such as registering the app, editing details or requesting review, first show you what will change and run only after you approve. Age rating, registering the Web product launch URL and testing in the ONEstore app are done by you.</p><p class="fn" lang="zh-Hans">应用登记、信息修改、申请审核等会更改 ONEconsole 的操作，会先展示要更改的内容，经您批准后再执行。年龄分级、登记 Web 商品运行 URL、在 ONEstore 应用中测试需由您亲自进行。</p><p class="fn" lang="ja">アプリ登録、情報修正、審査リクエストなど ONEconsole を変更する作業は、変更内容を先に提示し、承認を得てから実行します。年齢レーティング、Web 商品の実行 URL 登録、ONEstore アプリでのテストはご自身で行います。</p>
+  <div class="links"><a class="more" href="https://onestore-dev.gitbook.io/dev/ai/intro" target="_blank" rel="noopener"><span lang="ko">AI로 원스토어 출시하기 →</span><span lang="en">Launch on ONEstore with AI →</span><span lang="zh-Hans">用 AI 上线 ONEstore →</span><span lang="ja">AI で ONEstore にリリースする →</span></a></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">03</span>
+    <h2 class="sec-title" lang="ko">수수료율</h2><h2 class="sec-title" lang="en">Fees</h2><h2 class="sec-title" lang="zh-Hans">服务费率</h2><h2 class="sec-title" lang="ja">手数料率</h2>
+    <p class="sec-lead" lang="ko">AI게임은 미니게임(웹게임)과 같은 서비스 이용료율을 적용합니다.</p><p class="sec-lead" lang="en">AI Games use the same service fee rates as mini games (web games).</p><p class="sec-lead" lang="zh-Hans">AI 游戏适用与小游戏（网页游戏）相同的服务费率。</p><p class="sec-lead" lang="ja">AI ゲームにはミニゲーム（ウェブゲーム）と同じサービス利用料率が適用されます。</p>
+  </div>
+  <div class="grid g2">
+    <article class="card">
+      <span class="no">IAP</span>
+      <h3 lang="ko">인앱결제</h3><h3 lang="en">In-app purchases</h3><h3 lang="zh-Hans">应用内支付</h3><h3 lang="ja">アプリ内決済</h3>
+      <b class="big">20%</b>
+      <p lang="ko">사용자 결제금액 기준입니다. 원스토어 쿠폰·포인트·통신사 멤버십 등 할인수단으로 할인된 금액은 50%입니다.</p><p lang="en">Based on the amount the user pays. For the portion discounted with ONEstore coupons, points, carrier memberships or other discounts, the rate is 50%.</p><p lang="zh-Hans">按用户支付金额计。通过 ONEstore 优惠券、积分、运营商会员等折扣手段减免的金额，费率为50%。</p><p lang="ja">ユーザー決済金額が基準です。ONEstore クーポン・ポイント・通信キャリアのメンバーシップなどの割引手段で割り引かれた金額は50%です。</p>
+    </article>
+    <article class="card">
+      <span class="no">IAA</span>
+      <h3 lang="ko">인앱광고</h3><h3 lang="en">In-app ads</h3><h3 lang="zh-Hans">应用内广告</h3><h3 lang="ja">アプリ内広告</h3>
+      <b class="big">80 : 20</b>
+      <p lang="ko">광고수익을 개발자 80 : 원스토어 20으로 배분합니다. 광고수익 = 총 광고 매출 − 광고 네트워크·미디에이션 수수료</p><p lang="en">Ad revenue is split 80 to the developer and 20 to ONEstore. Ad revenue = total ad sales − ad network and mediation fees.</p><p lang="zh-Hans">广告收益按开发者80 : ONEstore 20 分配。广告收益 = 广告总收入 − 广告网络·聚合平台手续费。</p><p lang="ja">広告収益をデベロッパー80 : ONEstore 20で配分します。広告収益 = 広告総売上 − 広告ネットワーク・メディエーション手数料。</p>
+    </article>
+  </div>
+  <div class="notice">
+    <p lang="ko">감면 프로그램: 중소 개발자 서비스 이용료 감면 등 다른 인하 프로그램은 적용되지 않습니다.</p><p lang="en">Fee reduction programs: other reduction programs, such as the service fee reduction for small and medium developers, do not apply.</p><p lang="zh-Hans">减免项目：不适用中小开发者服务费减免等其他下调项目。</p><p lang="ja">減免プログラム：中小デベロッパー向けサービス利用料の減免など、その他の引き下げプログラムは適用されません。</p>
+    <p lang="ko">정산: 상품가격(또는 광고수익)에서 서비스 이용료를 뺀 금액을 지급합니다. 금액은 VAT 포함 기준입니다.</p><p lang="en">Settlement: we pay the product price (or ad revenue) minus the service fee. Amounts include VAT.</p><p lang="zh-Hans">结算：支付商品价格（或广告收益）扣除服务费后的金额。金额以含增值税（VAT）为准。</p><p lang="ja">精算：商品価格（または広告収益）からサービス利用料を差し引いた金額をお支払いします。金額は VAT 込みが基準です。</p>
+  </div>
+  <p class="fn"><span lang="ko">출처:</span><span lang="en">Source:</span><span lang="zh-Hans">出处：</span><span lang="ja">出典：</span> <a href="https://onestore-dev.gitbook.io/dev/docs/payment/service_fee/korea#mini-game" target="_blank" rel="noopener"><span lang="ko">원스토어 개발자 가이드 > 서비스 이용료율 > 대한민국 > 미니게임</span><span lang="en">ONEstore developer guide > Service fee rates > Korea > Mini games</span><span lang="zh-Hans">ONEstore 开发者指南 > 服务费率 > 韩国 > 小游戏</span><span lang="ja">ONEstore デベロッパーガイド > サービス利用料率 > 韓国 > ミニゲーム</span></a></p>
+</div></section>
+
+<section class="sec soft" id="exposure"><div class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">04</span>
+    <h2 class="sec-title" lang="ko">노출 지원 한눈에</h2><h2 class="sec-title" lang="en">Exposure support at a glance</h2><h2 class="sec-title" lang="zh-Hans">曝光支持一览</h2><h2 class="sec-title" lang="ja">露出サポートの概要</h2>
+    <p class="sec-lead" lang="ko">원스토어는 AI Games에 출시된 게임을 직접 플레이해 보고, 그중 고른 게임을 아래 두 가지 방식으로 이용자에게 소개합니다.</p><p class="sec-lead" lang="en">ONEstore plays the games launched in AI Games itself and introduces the ones it selects to users in the two ways below.</p><p class="sec-lead" lang="zh-Hans">ONEstore 会亲自试玩在 AI Games 上线的游戏，并通过以下两种方式向用户介绍其中精选的游戏。</p><p class="sec-lead" lang="ja">ONEstore は AI Games で配信されたゲームを実際にプレイし、その中から選んだゲームを次の2つの方法でユーザーに紹介します。</p>
+  </div>
+  <div class="notice">
+    <p lang="ko">노출할 게임은 원스토어가 고릅니다. AI게임으로 출시했다고 모두 노출되지는 않습니다. 노출이 정해진 게임에는 원스토어가 따로 연락해 진행 방법을 안내합니다.</p><p lang="en">ONEstore chooses which games to feature. Launching as an AI Game does not mean every game is featured. If your game is chosen, ONEstore will contact you separately with the next steps.</p><p lang="zh-Hans">曝光游戏由 ONEstore 挑选。并非以 AI 游戏上线就都会获得曝光。确定曝光的游戏，ONEstore 会另行联系并说明进行方法。</p><p lang="ja">露出するゲームは ONEstore が選びます。AI ゲームとしてリリースしても、すべてが露出されるわけではありません。露出が決まったゲームには、ONEstore から別途連絡し、進め方をご案内します。</p>
+  </div>
+  <div class="grid g2 gap-top">
+    <article class="card">
+      <span class="no">A</span>
+      <h3 lang="ko">상단 피쳐드</h3><h3 lang="en">Top featured banner</h3><h3 lang="zh-Hans">顶部精选</h3><h3 lang="ja">トップフィーチャー</h3>
+      <p lang="ko">AI Games 메뉴 > 추천 탭 맨 위 배너에 게임을 올립니다.</p><p lang="en">Your game goes in the banner at the very top of AI Games menu > Recommended tab.</p><p lang="zh-Hans">将游戏放在 AI Games 菜单 > 推荐页签最上方的横幅中。</p><p lang="ja">AI Games メニュー > おすすめタブ最上部のバナーにゲームを掲載します。</p>
+    </article>
+    <article class="card">
+      <span class="no">B</span>
+      <h3 lang="ko">매거진</h3><h3 lang="en">Magazine</h3><h3 lang="zh-Hans">杂志</h3><h3 lang="ja">マガジン</h3>
+      <p lang="ko">만든 사람의 이야기를 인터뷰로 담아 'AI게임 인터뷰' 시리즈로 발행합니다. 왜 만들었고, AI로 어디까지 해냈고, 어디서 막혔는지를 개발자의 말로 전합니다.</p><p lang="en">We interview the maker and publish it in the "AI Game Interview" series: why they made it, how far AI took them and where they got stuck, in the developer's own words.</p><p lang="zh-Hans">以访谈形式记录制作者的故事，作为“AI 游戏访谈”系列发布。用开发者自己的话讲述为什么做、用 AI 做到了哪一步、在哪里卡住了。</p><p lang="ja">作った人のストーリーをインタビューにまとめ、「AI ゲームインタビュー」シリーズとして発行します。なぜ作ったのか、AI でどこまでできたのか、どこでつまずいたのかを、デベロッパー自身の言葉で伝えます。</p>
+    </article>
+  </div>
+
+  <h3 class="sub" lang="ko">어디에 어떻게 보이나요</h3><h3 class="sub" lang="en">Where and how it appears</h3><h3 class="sub" lang="zh-Hans">在哪里、如何展示</h3><h3 class="sub" lang="ja">どこにどう表示されるか</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr>
+      <th lang="ko">항목</th><th lang="en">Item</th><th lang="zh-Hans">项目</th><th lang="ja">項目</th>
+      <th lang="ko">A. 상단 피쳐드</th><th lang="en">A. Top featured banner</th><th lang="zh-Hans">A. 顶部精选</th><th lang="ja">A. トップフィーチャー</th>
+      <th lang="ko">B. 매거진</th><th lang="en">B. Magazine</th><th lang="zh-Hans">B. 杂志</th><th lang="ja">B. マガジン</th>
+    </tr></thead>
+    <tbody>
+      <tr><td lang="ko">노출 위치</td><td lang="en">Placement</td><td lang="zh-Hans">曝光位置</td><td lang="ja">表示位置</td><td lang="ko">AI Games > 추천 탭 맨 위 배너</td><td lang="en">AI Games > banner at the top of the Recommended tab</td><td lang="zh-Hans">AI Games > 推荐页签最上方横幅</td><td lang="ja">AI Games > おすすめタブ最上部のバナー</td><td lang="ko">AI Games > 추천 탭 맨 위 배너(매거진 뱃지) + AI게임 매거진 목록</td><td lang="en">AI Games > banner at the top of the Recommended tab (Magazine badge) + AI Game magazine list</td><td lang="zh-Hans">AI Games > 推荐页签最上方横幅（杂志标签）+ AI 游戏杂志列表</td><td lang="ja">AI Games > おすすめタブ最上部のバナー（マガジンバッジ）+ AI ゲームマガジン一覧</td></tr>
+      <tr><td lang="ko">보이는 모습</td><td lang="en">What users see</td><td lang="zh-Hans">展示样式</td><td lang="ja">見え方</td><td lang="ko">게임 이미지 + 한 줄 소개 + 게임명 + 뱃지</td><td lang="en">Game image + one-line intro + game title + badge</td><td lang="zh-Hans">游戏图片 + 一句话介绍 + 游戏名 + 标签</td><td lang="ja">ゲーム画像 + 一行紹介 + ゲーム名 + バッジ</td><td lang="ko">세로로 읽는 인터뷰 페이지 (커버, 게임 정보, Q&amp;A, 이미지)</td><td lang="en">A vertically scrolling interview page (cover, game info, Q&amp;A, images)</td><td lang="zh-Hans">竖向阅读的访谈页面（封面、游戏信息、Q&amp;A、图片）</td><td lang="ja">縦に読むインタビューページ（カバー、ゲーム情報、Q&amp;A、画像）</td></tr>
+      <tr><td lang="ko">누르면</td><td lang="en">On tap</td><td lang="zh-Hans">点击后</td><td lang="ja">タップすると</td><td lang="ko">게임이 바로 실행됩니다</td><td lang="en">The game starts right away</td><td lang="zh-Hans">游戏立即运行</td><td lang="ja">ゲームがすぐに起動します</td><td lang="ko">매거진 페이지가 열리고, 맨 아래 '{게임명} 해보기' 버튼으로 게임 상세에 들어갑니다</td><td lang="en">The magazine page opens; the "Try {game title}" button at the bottom leads to the game detail page</td><td lang="zh-Hans">打开杂志页面，通过最下方的“试玩 {游戏名}”按钮进入游戏详情</td><td lang="ja">マガジンページが開き、最下部の「{ゲーム名}を遊ぶ」ボタンからゲーム詳細に移動します</td></tr>
+      <tr><td lang="ko">노출 기간</td><td lang="en">Duration</td><td lang="zh-Hans">曝光期间</td><td lang="ja">表示期間</td><td lang="ko">주 단위 편성</td><td lang="en">Scheduled weekly</td><td lang="zh-Hans">按周编排</td><td lang="ja">週単位で編成</td><td lang="ko">배너는 발행 주에 노출, 매거진 목록에는 계속 남습니다</td><td lang="en">The banner runs in the week of publication; the article stays in the magazine list</td><td lang="zh-Hans">横幅在发布当周曝光，杂志列表中会一直保留</td><td lang="ja">バナーは発行週に表示され、マガジン一覧には掲載され続けます</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="sub" lang="ko">실제 화면 예시</h3><h3 class="sub" lang="en">Real screen examples</h3><h3 class="sub" lang="zh-Hans">实际画面示例</h3><h3 class="sub" lang="ja">実際の画面例</h3>
+  <p class="cap-lead"><b><span lang="ko">A. 상단 피쳐드</span><span lang="en">A. Top featured banner</span><span lang="zh-Hans">A. 顶部精选</span><span lang="ja">A. トップフィーチャー</span></b> · <span lang="ko">AI Games > 추천 탭 맨 위</span><span lang="en">AI Games > top of the Recommended tab</span><span lang="zh-Hans">AI Games > 推荐页签最上方</span><span lang="ja">AI Games > おすすめタブ最上部</span></p>
+  <div class="shot-row">
+    <figure class="shot"><img src="assets/aigames-featured.jpg" alt="AI Games featured banner" loading="lazy" width="640" height="599"><figcaption><span lang="ko">누르면 게임이 바로 실행됩니다</span><span lang="en">Tap and the game starts right away</span><span lang="zh-Hans">点击后游戏立即运行</span><span lang="ja">タップするとゲームがすぐに起動します</span></figcaption></figure>
+    <ol class="legend">
+      <li><i>1</i><span lang="ko">뱃지 (신작 등)</span><span lang="en">Badge (New, etc.)</span><span lang="zh-Hans">标签（新作等）</span><span lang="ja">バッジ（新作など）</span></li>
+      <li><i>2</i><span lang="ko">게임명</span><span lang="en">Game title</span><span lang="zh-Hans">游戏名</span><span lang="ja">ゲーム名</span></li>
+      <li><i>3</i><span lang="ko">한 줄 소개</span><span lang="en">One-line intro</span><span lang="zh-Hans">一句话介绍</span><span lang="ja">一行紹介</span></li>
+      <li><i>4</i><span lang="ko">배너 이미지</span><span lang="en">Banner image</span><span lang="zh-Hans">横幅图片</span><span lang="ja">バナー画像</span></li>
+    </ol>
+  </div>
+  <p class="cap-lead mt"><b><span lang="ko">B. 매거진</span><span lang="en">B. Magazine</span><span lang="zh-Hans">B. 杂志</span><span lang="ja">B. マガジン</span></b> · <span lang="ko">배너에서 인터뷰 페이지, 게임 상세까지</span><span lang="en">From the banner to the interview page and the game detail page</span><span lang="zh-Hans">从横幅到访谈页面，再到游戏详情</span><span lang="ja">バナーからインタビューページ、ゲーム詳細まで</span></p>
+  <div class="shot-strip">
+    <figure class="shot"><img src="assets/aigames-mag-1-banner.jpg" alt="Magazine banner" loading="lazy" width="560" height="524"><figcaption><b>1</b> <span lang="ko">매거진 배너: 뱃지 매거진, 게임명 제작기, 호 제목</span><span lang="en">Magazine banner: Magazine badge, "making of" with the game title, issue title</span><span lang="zh-Hans">杂志横幅：杂志标签、游戏名制作记、期刊标题</span><span lang="ja">マガジンバナー：マガジンバッジ、ゲーム名の制作記、号タイトル</span></figcaption></figure>
+    <figure class="shot"><img src="assets/aigames-mag-2-cover.jpg" alt="Magazine cover and game info" loading="lazy" width="600" height="650"><figcaption><b>2</b> <span lang="ko">커버·게임 정보: 개발사, 장르, AI 도구, 출시일</span><span lang="en">Cover and game info: developer, genre, AI tools, release date</span><span lang="zh-Hans">封面·游戏信息：开发商、类型、AI 工具、上线日期</span><span lang="ja">カバー・ゲーム情報：デベロッパー、ジャンル、AI ツール、リリース日</span></figcaption></figure>
+    <figure class="shot"><img src="assets/aigames-mag-3-interview.jpg" alt="Interview questions and answers" loading="lazy" width="600" height="650"><figcaption><b>3</b> <span lang="ko">인터뷰 본문: 답변 속 핵심 문장은 형광펜</span><span lang="en">Interview: key sentences in the answers are highlighted</span><span lang="zh-Hans">访谈正文：回答中的关键句用荧光笔标出</span><span lang="ja">インタビュー本文：回答の重要な一文は蛍光ペンで強調</span></figcaption></figure>
+    <figure class="shot"><img src="assets/aigames-mag-4-play.jpg" alt="Try the game button" loading="lazy" width="600" height="650"><figcaption><b>4</b> <span lang="ko">해보기 버튼: 누르면 게임 상세로 이동</span><span lang="en">Try button: tap to go to the game detail page</span><span lang="zh-Hans">试玩按钮：点击进入游戏详情</span><span lang="ja">「遊ぶ」ボタン：タップするとゲーム詳細へ移動</span></figcaption></figure>
+    <figure class="shot"><img src="assets/aigames-mag-5-list.jpg" alt="AI Game magazine list" loading="lazy" width="600" height="650"><figcaption><b>5</b> <span lang="ko">매거진 목록: 발행 후 계속 남습니다</span><span lang="en">Magazine list: stays after publication</span><span lang="zh-Hans">杂志列表：发布后一直保留</span><span lang="ja">マガジン一覧：発行後も掲載され続けます</span></figcaption></figure>
+  </div>
+  <p class="fn" lang="ko">예시: 지워진 동화(상단 피쳐드), AI게임 인터뷰 2호 타이니 디펜스(매거진). 원스토어 앱 실제 화면입니다.</p><p class="fn" lang="en">Examples: 지워진 동화 (top featured banner) and AI Game Interview No. 2, 타이니 디펜스 (magazine). These are real screens from the ONEstore app in Korea.</p><p class="fn" lang="zh-Hans">示例：지워진 동화（顶部精选）、AI 游戏访谈第2期 타이니 디펜스（杂志）。为 ONEstore 应用的实际画面（韩国）。</p><p class="fn" lang="ja">例：지워진 동화（トップフィーチャー）、AI ゲームインタビュー第2号 타이니 디펜스（マガジン）。ONEstore アプリの実際の画面（韓国）です。</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">05</span>
+    <h2 class="sec-title">FAQ</h2>
+  </div>
+  <div class="grid g2">
+    <article class="card">
+      <h3 lang="ko">AI게임이면 모두 노출되나요?</h3><h3 lang="en">Are all AI Games featured?</h3><h3 lang="zh-Hans">所有 AI 游戏都会获得曝光吗？</h3><h3 lang="ja">AI ゲームならすべて露出されますか？</h3>
+      <p lang="ko">아니요. 원스토어가 직접 플레이해 보고 소개할 게임을 고릅니다. 처음부터 끝까지 막힘없이 동작하는지가 가장 큰 기준입니다.</p><p lang="en">No. ONEstore plays the games itself and chooses which ones to introduce. The main criterion is whether the game runs smoothly from start to finish.</p><p lang="zh-Hans">不是。ONEstore 会亲自试玩后挑选要介绍的游戏。最重要的标准是游戏能否从头到尾顺畅运行。</p><p lang="ja">いいえ。ONEstore が実際にプレイし、紹介するゲームを選びます。最初から最後まで問題なく動作するかが最も重要な基準です。</p>
+    </article>
+    <article class="card">
+      <h3 lang="ko">노출할 게임으로 정해지면 어떻게 진행되나요?</h3><h3 lang="en">What happens if my game is chosen?</h3><h3 lang="zh-Hans">被选为曝光游戏后如何进行？</h3><h3 lang="ja">露出するゲームに選ばれたらどう進みますか？</h3>
+      <p lang="ko">원스토어가 따로 연락해 진행 방법을 안내합니다.</p><p lang="en">ONEstore will contact you separately with the next steps.</p><p lang="zh-Hans">ONEstore 会另行联系并说明进行方法。</p><p lang="ja">ONEstore から別途連絡し、進め方をご案内します。</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="sec apply"><div class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">06</span>
+    <h2 class="sec-title" lang="ko">지금 시작하기</h2><h2 class="sec-title" lang="en">Get started</h2><h2 class="sec-title" lang="zh-Hans">立即开始</h2><h2 class="sec-title" lang="ja">今すぐ始める</h2>
+    <p class="sec-lead" lang="ko">AI Game 가이드에서 등록 방법을 확인하고, 원스토어 플러그인으로 출시를 준비하세요.</p><p class="sec-lead" lang="en">Check how to register in the AI Game guide, and prepare your launch with the ONEstore plugin.</p><p class="sec-lead" lang="zh-Hans">请在 AI Game 指南中确认登记方法，并用 ONEstore 插件准备上线。</p><p class="sec-lead" lang="ja">AI Game ガイドで登録方法を確認し、ONEstore プラグインでリリースを準備してください。</p>
+  </div>
+  <div class="ctas">
+    <a class="btn primary" href="https://onestore-dev.gitbook.io/dev/docs/apps/register-app/ai-game" target="_blank" rel="noopener"><span lang="ko">AI Game 가이드 보기</span><span lang="en">View the AI Game guide</span><span lang="zh-Hans">查看 AI Game 指南</span><span lang="ja">AI Game ガイドを見る</span></a>
+    <a class="btn ghost" href="https://onestore-dev.gitbook.io/dev/ai/intro" target="_blank" rel="noopener"><span lang="ko">AI로 원스토어 출시하기</span><span lang="en">Launch on ONEstore with AI</span><span lang="zh-Hans">用 AI 上线 ONEstore</span><span lang="ja">AI で ONEstore にリリースする</span></a>
+    <a class="btn ghost" href="index.html" data-lang-link><span lang="ko">파트너 안내 홈으로</span><span lang="en">Back to the partner guide home</span><span lang="zh-Hans">返回合作伙伴指南首页</span><span lang="ja">パートナーガイドホームへ</span></a>
+  </div>
+</div></section>
+
+</main>
+
+<footer class="foot"><div class="wrap">
+  <p><span lang="ko">게임 입점 및 마케팅 협업 문의</span><span lang="en">Game launch and marketing collaboration inquiries</span><span lang="zh-Hans">游戏入驻及营销合作咨询</span><span lang="ja">ゲーム配信・マーケティング協業のお問い合わせ</span> <a href="mailto:gamebiz@onestorecorp.com">gamebiz@onestorecorp.com</a></p>
+  <p lang="ko">내용은 2026년 12월 기준입니다. © One store Co., Ltd.</p>
+  <p lang="en">Content is as of December 2026. © One store Co., Ltd.</p>
+  <p lang="zh-Hans">内容截至2026年12月。© One store Co., Ltd.</p>
+  <p lang="ja">内容は2026年12月時点のものです。© One store Co., Ltd.</p>
+</div></footer>
+
+</body>
+</html>

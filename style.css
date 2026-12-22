@@ -192,3 +192,29 @@ a.tag:hover{background:rgba(107,76,255,.22)}
 /* 대문 KPI 5칸 */
 .nums.n5 .wrap{grid-template-columns:repeat(5,1fr)}
 @media (max-width:860px){.nums.n5 .wrap{grid-template-columns:repeat(2,1fr)}.nums.n5 .num:last-child{grid-column:1/-1}}
+
+/* AI게임 상세(aigames.html) */
+.ag .sub{font-size:20px;font-weight:800;margin:40px 0 14px}
+.ag .links .more{display:inline-block;margin-top:14px;font-weight:800;color:var(--purple-ink);text-decoration:none}
+.ag .links .more:hover{text-decoration:underline}
+.cmd{margin-top:18px;border-radius:14px;background:var(--navy);color:#fff;padding:18px 20px;min-width:0}
+.cmd .tag{margin:0 0 10px;background:rgba(169,155,255,.2);color:var(--lilac)}
+.cmd code{display:block;font-family:ui-monospace,Consolas,monospace;font-size:14.5px;overflow-wrap:anywhere;margin-bottom:8px}
+.cmd p{margin:0;color:var(--d-muted);font-size:15px}
+.cap-lead{font-size:15.5px;color:var(--muted);margin:0 0 12px}
+.cap-lead b{color:var(--ink)}
+.cap-lead.mt{margin-top:28px}
+.shot{margin:0;min-width:0}
+.shot img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(27,29,58,.08)}
+.shot figcaption{font-size:13.5px;line-height:1.5;color:var(--muted);margin-top:8px}
+.shot figcaption b{color:var(--red-ink);margin-right:2px}
+.shot-row{display:grid;grid-template-columns:360px 1fr;gap:24px;align-items:center}
+.shot-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 14px}
+.legend{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.legend li{display:flex;align-items:center;gap:10px;font-size:15.5px;font-weight:600}
+.legend i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--red-ink);color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
+@media (max-width:560px){
+  .shot-row{grid-template-columns:1fr}
+  .shot-row .shot{max-width:300px}
+  .shot-strip{grid-template-columns:1fr 1fr}
+}
