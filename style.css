@@ -220,6 +220,7 @@ a.tag:hover{background:rgba(107,76,255,.22)}
 }
 /* AI게임 상세 포인트 컬러: 원퀘스트와 같은 민트(.sp) — 2026-12-22 사용자 지시 */
 .sp.ag td{white-space:normal} /* 이 페이지 표는 긴 문장 칸이라 .sp 의 줄바꿈 금지를 푼다 */
+.sp.lt td{white-space:normal} /* 디렉터스 컷·원샵: 결제 수단·이벤트 내용처럼 긴 칸이 있어 표 밖으로 잘리지 않게 줄바꿈을 허용 */
 .sp.ag .links .more{color:var(--mint-ink)}
 .sp.ag .cmd .tag{background:rgba(127,224,200,.16);color:var(--mint-light)}
 .sp.ag .legend i{background:var(--mint-ink)}
